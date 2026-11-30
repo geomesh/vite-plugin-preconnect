@@ -33,11 +33,7 @@ export interface PreconnectOptions {
  * Origins can be provided directly or extracted from environment variables.
  */
 export function preconnect(options: PreconnectOptions = {}): Plugin {
-  const {
-    origins: staticOrigins = [],
-    envUrls = [],
-    dnsPrefetch = false,
-  } = options;
+  const { origins: staticOrigins = [], envUrls = [], dnsPrefetch = false } = options;
 
   let config: ResolvedConfig;
 
